@@ -1,0 +1,30 @@
+quiz_name,quiz_date,grade,class,subject,region
+Math Quiz 1,2024-01-10,8,A,Mathematics,North
+Math Quiz 1,2024-01-10,8,B,Mathematics,North
+Math Quiz 1,2024-01-10,7,A,Mathematics,South
+Math Quiz 1,2024-01-10,7,B,Mathematics,South
+Math Quiz 1,2024-01-10,9,A,Mathematics,East
+Math Quiz 1,2024-01-10,9,B,Mathematics,East
+Math Quiz 1,2024-01-10,8,C,Mathematics,West
+Science Quiz 1,2024-01-17,8,A,Science,North
+Science Quiz 1,2024-01-17,8,B,Science,North
+Science Quiz 1,2024-01-17,7,A,Science,South
+Science Quiz 1,2024-01-17,7,B,Science,South
+Science Quiz 1,2024-01-17,9,A,Science,East
+Science Quiz 1,2024-01-17,9,B,Science,East
+Science Quiz 1,2024-01-17,8,C,Science,West
+English Quiz 1,2024-01-24,8,A,English,North
+English Quiz 1,2024-01-24,8,B,English,North
+English Quiz 1,2024-01-24,7,A,English,South
+English Quiz 1,2024-01-24,7,B,English,South
+English Quiz 1,2024-01-24,9,A,English,East
+English Quiz 1,2024-01-24,9,B,English,East
+English Quiz 1,2024-01-24,8,C,English,West
+History Quiz 1,2024-01-31,8,A,History,North
+History Quiz 1,2024-01-31,8,B,History,North
+History Quiz 1,2024-01-31,7,A,History,South
+History Quiz 1,2024-01-31,7,B,History,South
+History Quiz 1,2024-01-31,9,A,History,East
+History Quiz 1,2024-01-31,9,B,History,East
+History Quiz 1,2024-01-31,8,C,History,West
+
