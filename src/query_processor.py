@@ -3,21 +3,27 @@ AI-Powered Query Processor using LangChain
 Parses natural language queries and converts them to structured queries
 """
 try:
-    # Try newer LangChain import structure
+    # Try newer LangChain import structure (preferred)
     from langchain_openai import ChatOpenAI
     from langchain_core.prompts import ChatPromptTemplate
     from langchain_core.output_parsers import PydanticOutputParser
 except ImportError:
-    # Fallback to older structure
+    # Fallback to langchain-community (recommended fallback)
     try:
-        from langchain.chat_models import ChatOpenAI
-        from langchain.prompts import ChatPromptTemplate
-        from langchain.output_parsers import PydanticOutputParser
-    except ImportError:
-        # Alternative import paths
         from langchain_community.chat_models import ChatOpenAI
-        from langchain.prompts import ChatPromptTemplate
-        from langchain.output_parsers import PydanticOutputParser
+        from langchain_core.prompts import ChatPromptTemplate
+        from langchain_core.output_parsers import PydanticOutputParser
+    except ImportError:
+        # Last resort: old structure (deprecated)
+        try:
+            from langchain.chat_models import ChatOpenAI
+            from langchain.prompts import ChatPromptTemplate
+            from langchain.output_parsers import PydanticOutputParser
+        except ImportError:
+            raise ImportError(
+                "Could not import ChatOpenAI. Please install langchain-openai or langchain-community:\n"
+                "pip install langchain-openai langchain-community"
+            )
 from pydantic import BaseModel, Field
 from typing import Optional, List, Dict, Any
 from datetime import datetime, timedelta
